@@ -100,8 +100,9 @@ Ao concluir uma feature de UI ou IA:
 5. percorra a demo relevante e os estados de falha;
 6. registre `validation.md` com veredito `PASS` ou `FAIL`.
 
-Ausência de evidência é falha, não inferência. Use o agente `fresh_eyes_validator` apenas quando a sessão tiver
-autorização para delegar; caso contrário faça a passagem independente na sessão principal.
+Marque `FAIL` se faltar evidência. Use `fresh_eyes_validator` apenas com autorização para delegar.
+Se a própria sessão que implementou a mudança fizer a validação, registre uma autorrevisão em
+`validation.md`. Reserve o termo revisão independente para quem não participou da implementação.
 
 ## Git e ações externas
 

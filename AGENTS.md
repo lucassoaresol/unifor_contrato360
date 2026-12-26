@@ -20,6 +20,8 @@ Este arquivo define as convenções duráveis do Contrato360.
 
 ## Fluxo de trabalho
 
+- Respeite o modelo e o esforço escolhidos para a sessão. Ao delegar, deixe os agentes herdar essa
+  escolha, salvo instrução explícita do usuário.
 - Use `.agents/skills/tlc-spec-driven` para especificar, implementar, retomar ou validar features.
 - A origem da skill está em `.agents/vendor.json`; verifique atualizações com `npm run skill:check`.
 - Para atualizar, exija worktree limpo, rode `npm run skill:merge`, revise conflitos e valide antes de aceitar.
