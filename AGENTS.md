@@ -4,7 +4,11 @@ Este arquivo define as convenções duráveis do Contrato360.
 
 ## Fontes canônicas
 
-- Comece por `.specs/STATE.md` e `.specs/features/INDEX.md`.
+- Para instalar e executar, consulte [Executar localmente](README.md#executar-localmente).
+- Para retomar o produto, comece pelo [Handoff](.specs/STATE.md#handoff) e pelo índice
+  [Em execução](.specs/features/INDEX.md#em-execução). Antes de alterar o produto, confira as
+  [restrições ativas](.specs/STATE.md#restrições-ativas) e a spec da feature em execução.
+- Consulte o [estado verificado](.specs/STATE.md#estado-verificado) quando precisar das evidências anteriores.
 - O escopo de produto é `docs/Handoff para Codex — MVP Contrato360.md`.
 - Use apenas a feature marcada como `Em execução`; itens propostos não autorizam implementação.
 - Código, testes, specs vivas e documentação local prevalecem sobre fontes externas.
